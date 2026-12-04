@@ -1,7 +1,7 @@
 {
-  "version": "1.0.8",
-  "release_date": "2026-11-27",
-  "changelog": "Что нового:\n• Обновлён пакет драйверов\n• Исправлены ошибки совместимости",
-  "download_url": "https://github.com/cherkesovbasil/PowdixWIKI/releases/download/v1.0.8/PowdixWIKI_1.0.8.zip",
-  "checksum_sha256": "a21f92ac06075e89ae0383950deec30177f40b3ef528e126275e675511f3356e"
+  "version": "1.0.9",
+  "release_date": "2026-12-04",
+  "changelog": "Что нового:\n• Обновлена анимация окна визуализации пучка (теперь не блокирует окно)\n• Добавлена методика по остаточному аустениту\n• Убрана ошибка в наименовании отклонений (СКО)\n• В конфигуратор добавлены примеры дифрактограмм для классических схем\n• В руководства добавлены IQOQPQ для версии POWDIX PRO",
+  "download_url": "https://github.com/cherkesovbasil/PowdixWIKI/releases/download/v1.0.9/PowdixWIKI_1.0.9.zip",
+  "checksum_sha256": "2ae7a6b8d72467e9717e47878261c4d8696ad5b0beb6c127a55930b23f2b3ea3"
 }
